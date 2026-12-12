@@ -1,0 +1,11 @@
+name = "msdarshankirthic"
+main = "worker.js"
+compatibility_date = "2026-12-08"
+workers_dev = false
+preview_urls = false
+keep_vars = true
+
+[assets]
+directory = "./dist"
+html_handling = "drop-trailing-slash"
+not_found_handling = "none"

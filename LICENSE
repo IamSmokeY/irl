@@ -1,0 +1,19 @@
+Source code and content notice
+
+Copyright (c) 2026 Darshan Kirthic M S
+
+Source code
+The source code includes the workflow, Wrangler config, build.py, worker.js,
+functions/api/weather.js, the scripts and styles in dist/assets/, HTML
+structure and inline scripts. All rights reserved. No open-source licence has been granted for the code.
+
+Personal material and artwork
+The portfolio and blog text, generated text, resume, portrait, personal
+branding, illustrations, inline SVG artwork, animations, video and social
+preview image are excluded from any source code licence. No permission to
+reuse these materials is granted by this notice.
+
+Third-party material
+Third-party logos, fonts, lunar imagery, data and other third-party material
+remain subject to their respective terms. See README.md and the OFL notices
+in dist/assets/fonts/ for credits and font licence terms.

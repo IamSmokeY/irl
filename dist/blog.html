@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blog · Darshan Kirthic M S</title>
+    <meta
+      name="description"
+      content="How I build AI agents, document search and the backend systems behind them at AI Drive."
+    />
+    <meta name="author" content="Darshan Kirthic M S" />
+    <link rel="canonical" href="https://msdarshankirthic.com/blog" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Blog · Darshan Kirthic M S" />
+    <meta
+      property="og:description"
+      content="How I build AI agents, document search and the backend systems behind them at AI Drive."
+    />
+    <meta property="og:url" content="https://msdarshankirthic.com/blog" />
+    <meta property="og:image" content="https://msdarshankirthic.com/assets/images/share.png" />
+    <meta
+      property="og:image:alt"
+      content="Darshan Kirthic M S, backend and applied AI engineer, beside a lake in Coimbatore."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/images/mark.svg" />
+    <link rel="preload" href="assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      const minute = (Math.floor(Date.now() / 60000) + 330) % 1440;
+      let theme = minute < 375 || minute >= 1110 ? 'dark' : 'light';
+      try {
+        const saved = localStorage.getItem('dk-color-theme');
+        if (saved === 'dark' || saved === 'light') theme = saved;
+      } catch {}
+      document.documentElement.dataset.theme = theme;
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body class="journal">
+    <header class="wrap journal-head">
+      <a href="./"><img src="assets/images/darshan.jpg" alt="" width="40" height="40" />Darshan Kirthic M S</a>
+      <a href="./#writing"
+        ><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7" /></svg
+        >Portfolio</a
+      >
+    </header>
+    <main class="wrap">
+      <div class="journal-title">
+        <h1>Blog<span>.</span></h1>
+        <img class="last-light" width="600" height="300" alt="" src="assets/images/lake-print.svg" />
+      </div>
+      <article data-pinned="true">
+        <div class="stamp"><time datetime="2026-12">Dec 2026</time> <span>AI Drive</span></div>
+        <div>
+          <h2>
+            <a
+              href="https://myaidrive.com/blog/how-document-ingestion-works"
+              target="_blank"
+              rel="noopener noreferrer"
+              >How document ingestion works in AI Drive</a
+            >
+          </h2>
+          <p class="dek">
+            An agent can cite a page before the whole file is searchable. Here’s how I split the work across
+            two queues.
+          </p>
+          <p>
+            One worker extracts the text and keeps track of page numbers. Another adds metadata and builds the
+            search index. I walk through what happens when an upload changes midstream and how we avoid
+            indexing the wrong version.
+          </p>
+          <span class="read-post" aria-hidden="true"
+            >Read on AI Drive <svg class="i" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" /></svg
+          ></span>
+        </div>
+      </article>
+    </main>
+  </body>
+</html>
